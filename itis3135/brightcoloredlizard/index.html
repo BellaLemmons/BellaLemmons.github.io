@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Brightly-colored Lizard Co. | Welcome!</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/default.css">
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&display=swap" rel="stylesheet">
+        <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+        <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <!--Classes and divs used for consistent styling (or other stylization purposes). IDs used for both styling and javascript.-->
+        <div id="header" data-include="components/header.html"></div>
+        <main>
+            <section id="home">
+                <div class="heading">
+                    <h2>Welcome</h2>
+                </div>
+                <div class="container">
+                    <img class="rightimg" src="images/transparenttech.jpg" width="300" height="375" alt="Various different examples of clear tech, with the text 'NEVER FORGET WHAT THEY TOOK FROM US' at the top.">
+                    <p>Here at <em>Brightly-colored Lizard Co., </em>you'll find an array of devices and technology all themed after the clear tech aesthetic from the 90's/2000's.
+                    After all, why should such an integral part of our lives be forced to be boring?</p>
+                    
+                    <p>From controllers to computer mice, we have a wide array of devices in a variety of colors for you to choose from, with more products getting added regularly. Check in often to see what new products we have available!</p>
+                </div>
+            </section>
+ 
+            <section id="products">
+                <!--All products used under this section are sourced from killscreen.io-->
+                <div class="heading">
+                    <h2>Products</h2>
+                </div>
+                <div class="container">
+                    <div id="grid">
+                        <div class="image">
+                            <img id="ps5controller" src="images/clear-controller.jpg" width="300" height="300" alt="A Playstation controller with a clear case.">
+                        </div>
+
+                        <div class="desc">
+                            <h3>Playstation 5 Controller</h3>
+                            <p>$100</p>
+                            <p>A controller made for the Playstation 5, no stick drift guaranteed. Available in 5 different colors.</p>
+                        </div>
+                        <div class="variants">
+                            <div class="square clear" onclick="changeImg('clear')"></div>
+                            <div class="square pink" onclick="changeImg('pink')"></div>
+                            <div class="square green" onclick="changeImg('green')"></div>
+                            <div class="square blue" onclick="changeImg('blue')"></div>
+                            <div class="square purple" onclick="changeImg('purple')"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="mission">
+                <div class="heading">
+                    <h2>Our Mission</h2>
+                </div>
+                <!--Why the company was made and what our goal is, i.e. bringing the whimsy back into tech-->
+                <div class="container">
+                    <img class="rightimg" src="images/trevorproject.jpg" width="400" height="400" alt="A picture listing the different ways to contact The Trevor Project.">
+                    <p>So many devices now are the same boring few shades; it's hard to find something that truly pops. We want to bring back the joy and color that the Y2K "clear tech" craze brought to the world, so that's exactly what we'll do - one piece of tech at a time!</p>
+                    <p>With every purchase, 10% of the earnings will be donated to <em>The Trevor Project,</em> a non-profit suicide organization that is dedicated to offering support to LGBTQ+ youth and preventing suicides. This cause is highly important to us as a queer-owned business.
+                    If you would like to learn more about <em>The Trevor Project</em> and what they have done for queer youth, click <a href="https://www.thetrevorproject.org/" target="_blank" >here</a> to visit their website.</p>
+                </div>
+                
+            </section>
+
+            <section id="owner">
+                <div class="heading">
+                    <h2>Meet the Owner</h2>
+                </div>
+                <div class="container">
+                    <img class="rightimg" src="images/myselfie.jpg" width="281" height="500" alt="A selfie of the company owner.">
+                    <!--About the owner, AKA me! And other general facts about the company-->
+                    <p>Hi, my name's Bella and I'm the owner of <em>Brightly-colored Lizard Co.!</em> I wasn't around during the era when the clear tech aeshetic was popular, but looking back at it I've always felt so envious over it. Everything was so colorful and pretty! Not to mention how neat it is to
+                        see the inner workings of the device peeking through the casing. Unfortunately, that kind of joy isn't easily available nowadays. Everything is so focused on being "minimalist" and "modern;" it's just dull.
+                        That's why I decided to start this company - to bring color back to the technological world!
+                    </p>
+
+                    <p>Here's some other fun facts about me:</p>
+                        <ul>
+                            <li>Centered in Oakboro, NC</li>
+                            <li>Genderfluid and pansexual</li>
+                            <li>AuDHD</li>
+                            <li>UNC Charlotte 2027 graduate</li>
+                        </ul>
+                </div>
+            </section>
+
+            <section id="contact">
+                <!--How to contact us. Use a form page format to allow customers to "contact" support.-->
+                <div class="heading">
+                    <h2>Contact Us</h2>
+                </div>
+                <div class="container">
+                    <div id="hours">
+                    <p><strong>Hours:</strong></p>
+                    <ul>
+                        <li>Monday: 9AM - 5PM</li>
+                        <li>Tuesday: 9AM - 5PM</li>
+                        <li>Wednesday: 9AM - 5PM</li>
+                        <li>Thursday: 9AM - 5PM</li>
+                        <li>Friday: 9AM - 3PM</li>
+                        <li>Saturday: 10AM - 3PM</li>
+                        <li>Sunday: 10AM - 3PM</li>
+                    </ul>
+                    <p><strong>Phone number: </strong>555-555-5973</p> <!--555-555-LZRD-->
+                </div>
+                
+                <form>
+                    <fieldset>
+                        <legend><strong>Email Support</strong></legend>
+                        <label>Email:</label>
+                        <input type="email" id="email" name="email" placeholder="jdoe@gmail.com"><br>
+                        <label>Subject:</label>
+                        <input type="text" id="subject" name="subject" placeholder="Reason for contacting"><br>
+                        <label>Content:</label><br>
+                        <textarea id="content" rows="20" cols="92" placeholder="Type your issue or concern here."></textarea>
+                        <button type="button" id="sendMessage" onclick="sendEmail()">Send</button>
+                    </fieldset>
+                </form>
+
+                </div>
+            </section>
+
+            <div data-include="components/footer.html"></div>
+        </main>
+
+        <script src="../scripts/HTMLInclude.min.js"></script>
+        <script>
+            function showSection(id){ //showSection() allows for only one section to be displayed at a time without making separate files.
+                const sections = document.querySelectorAll('section');
+                for (section of sections){
+                    section.style.display = 'none';
+                }
+                const currSection = document.getElementById(id);
+                currSection.style.display = 'block';
+                document.title = "Brightly-colored Lizard Co. | " + currSection.querySelector('h2').textContent;
+            }
+            window.onload = showSection('home'); //default section that gets loaded
+
+            const sendButton = document.getElementById('sendMessage');
+            const email = document.getElementById('email');
+            const subject = document.getElementById('subject');
+            const content = document.getElementById('content');
+
+            function sendEmail(){ //sendEmail() mimics the look/abilty of sending an email to the support team. 
+                sendButton.textContent = "Sending...";
+                setTimeout(() => {
+                    sendButton.textContent = "Sent!";
+                }, 3000); //after 3 seconds from the function starting, sets button text to "sent!"
+                setTimeout(() => {
+                    sendButton.textContent = "Send";
+                    email.value = "";
+                    subject.value = "";
+                    content.value = "";
+                }, 4000); //after 4 seconds from the function starting/1 second after the text gets set to "sent!", resets all values to nothing and button back to "send"
+            }
+
+            const productimg = document.getElementById("ps5controller");
+
+            function changeImg(color){ //change the image of the product shown based on the square that is clicked
+                switch (color){
+                    case "clear":
+                        //set ps5controller image to clear controller
+                        productimg.src="images/clear-controller.jpg";
+                        productimg.alt="A Playstation controller with a clear case.";
+                        break;
+                    case "pink":
+                        //set ps5controller image to pink controller
+                        productimg.src="images/pink-controller.jpg";
+                        productimg.alt="A Playstation controller with a pink case.";
+                        break;
+                    case "green":
+                        //set ps5controller image to green controller
+                        productimg.src="images/green-controller.jpg";
+                        productimg.alt="A Playstation controller with a green case.";
+                        break;
+                    case "blue":
+                        //set ps5controller image to blue controller
+                        productimg.src="images/blue-controller.jpg";
+                        productimg.alt="A Playstation controller with a blue case.";
+                        break;
+                    case "purple":
+                        //set ps5controller image to purple controller 
+                        productimg.src="images/purple-controller.jpg";
+                        productimg.alt="A Playstation controller with a purple case.";    
+                }
+            }
+        </script>
+    </body>
+</html>

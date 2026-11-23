@@ -92,6 +92,19 @@ code{
     border: 1px dotted #e9e9f0;
 }
 
+#buttons{
+    text-align: center;
+}
+
+textarea{
+    height: 100px;
+    width: 100%;
+}
+
+input[type="text"]{
+    width: 50%;
+}
+
 @media screen and (max-width: 600px){
 
 }

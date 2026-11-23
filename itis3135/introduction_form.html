@@ -18,7 +18,7 @@
 
             <!--IDs used to connect inputs to labels. Div used to center buttons.-->
 
-            <form action="javascript code whatever">
+            <form id="introform">
                 <fieldset>
                     <legend>Basic Information + Format</legend>
                     <label for="firstname">First Name:</label><br>
@@ -43,13 +43,17 @@
                     <input type="text" id="mascotadj" name="mascotadj" placeholder="Enter an adjective here. An adjective is something that describes a noun (e.g. color, texture, personality, etc)." value="Bright-colored" required><br><br>
                     
                     <label for="mascotanimal">Mascot Animal:</label><br>
-                    <input type="text" id="mascotanimal" name="mascot animal" placeholder="Enter an animal here." value="Lizard" required><br>
+                    <input type="text" id="mascotanimal" name="mascot animal" placeholder="Enter an animal here." value="Lizard" required><br><br>
 
                     <label for="divider">Divider Symbol:</label><br>
                     <input type="text" id="divider" name="divider" placeholder="Enter a symbol here." value="|" required><br><br>
 
-                    <label for="picture">Picture:</label><br>
-                    <input type="file" id="picture" name="picture" accept="image/png, image/jpg, image/jpeg" value="images/selfie.jpg" required><br><br>
+                    <label for="intropicture">Picture:</label><br>
+                    <div id="loadImage">
+
+                    </div><br>
+                    <input type="file" id="intropicture" name="picture" required><br>
+                    <button type="button" onclick="loadImage()">Load Image</button><br><br>
                     
                     <label for="caption">Picture Caption:</label><br>
                     <input type="text" id="caption" name="caption" placeholder="This is a caption." value="A selfie from a year ago." required><br><br>
@@ -82,8 +86,6 @@
                    <label for="altpclocation">Alternate Computer and Location:</label><br>
                    <input type="text" id="altpclocation" name="altpclocation" value="Lenovo Gaming Laptop, anywhere with wifi and a nearby outlet." required><br><br>
 
-                   <!--Input for the courses goes here-->
-
                    <label for="funfact">Fun Fact (optional):</label><br>
                    <textarea id="funfact" name="funfact" placeholder="Enter a fun fact about yourself."></textarea><br><br>
 
@@ -99,9 +101,23 @@
                 </fieldset>
 
                 <fieldset>
+                    <legend>Courses</legend>
+                    <div id="fieldContainer">
+                        <div class="fieldWrapper">
+                            <label for="courseName">Course Name:</label>
+                            <input type="text" placeholder="XXXX1234 - Course Name" ID="courseName" name="courseName" value="ITIS3135 - Front-End Web App Development"><br>
+                            <label for="courseReason">Reason For Taking:</label><br>
+                            <textarea placeholder="Reason For Taking" id="courseReason" name="courseReason">I've taken an HTML class before, so I'd like to both refresh my HTML knowledge and potentially expand on it, too.</textarea><br>
+                            <button type="button" class="removeCourse">Remove Course</button>
+                        </div><br>
+                    </div>
+                    <button type="button" id="addCourse">Add Course</button>
+                </fieldset>
+
+                <fieldset>
                     <legend>Links</legend>
                     <label for="cltweb">CLT Web:</label><br>
-                   <input type="url" id="cltweb" name="cltweb" value="" placeholder="Enter the link to your CLT Webpage." required><br>
+                   <input type="url" id="cltweb" name="cltweb" value="" placeholder="Enter the link to your CLT Webpage." required><br><br>
 
                    <label for="githubio">GitHub.io:</label><br>
                    <input type="url" id="githubio" name="githubio" value="" placeholder="Enter the link to your GitHub.io webpage." required><br><br>
@@ -118,19 +134,18 @@
                    <label for="linkedin">LinkedIn:</label><br>
                    <input type="url" id="linkedin" name="linkedin" value="" placeholder="Enter the link to your LinkedIn profile." required><br><br>
                 </fieldset>
-                   
-                <div>
-                   <button type="submit">Submit</button>
+                   <br>
+                <div id="buttons">
+                   <button type="submit" id="submit">Submit</button>
                    <button type="reset">Reset</button>
-                   <button type="button">Clear</button>
+                   <button type="button" id="clear">Clear</button>
+                   <button type="button">Generate HTML</button>
+                   <button type="button">Generate JSON</button>
+                   <button type="button">Generate XML</button>
                 </div>
-
-                </fieldset>
             </form>
-
-
         </main>
-
+        <script src="scripts/introduction.js"></script>
         <div data-include="components/footer.html"></div>
         <script src="scripts/HTMLInclude.min.js"></script>
     </body>
