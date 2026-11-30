@@ -1,0 +1,79 @@
+{
+  "firstName": "Isabelle",
+  "middleName": "",
+  "nickname": "Bella",
+  "lastName": "Lemmons",
+  "acknowledgment": "I understand that this is a public document, and I won’t put anything here I wouldn’t want anyone to see.",
+  "acknowledgmentDate": "2026-08-24",
+  "prettyNameDivider": "|",
+  "adjectives": "Brightly-colored",
+  "animal": "Lizard",
+  "img": "images/selfie.jpg",
+  "pictureAlt": "A selfie of the creator from a year ago.",
+  "caption": "A selfie from a year ago.",
+  "personalInfo": {
+    "statement": "Hello! As you can see, my name is Bella (though I also go by Isaac). I use any pronouns, so you may refer to me however you see fit: He, she, they, it, whatever comes to mind. I am currently in my last semester of my computer science degree. I’m hoping to use my degree to both find a job in the computer science industry and to help get me started towards making indie games on my own. I have a lot of different hobbies that I like to do when I'm not busy with schoolwork. My most recent hobby that I've been getting into is voice acting, but I also enjoy playing video games, drawing, writing, and crocheting. Maybe one day I can make a small career out of my voice work!",
+    "personalBackground": "I've always enjoyed making different worlds and characters. I've also always enjoyed playing video games. Why not combine the two?",
+    "professionalBackground": "Unfortunately I work at Arby's. I'm hoping to find a new job soon because I genuinely hate it there, LOL.",
+    "academicBackground": "Computer Science major with a concentration in game development.",
+    "primaryWorkComputer": "CyberPowerPC, PC, Windows 11 25H2",
+    "primaryWorkLocation": "My bedroom",
+    "alternateComputerLocation": "Lenovo Gaming Laptop, anywhere with wifi and a nearby outlet."
+  },
+  "courses": [
+    {
+      "department": "ITIS",
+      "courseNumber": "3135",
+      "courseTitle": "Front-End Web Application Development",
+      "reasonForTaking": "I've taken an HTML class before, so I'd like to both refresh my HTML knowledge and potentially expand on it, too."
+    },
+    {
+      "department": "ITCS",
+      "courseNumber": "3153",
+      "courseTitle": "Intro to Artificial Intelligence",
+      "reasonForTaking": "It's required for the computer science degree and I heard it was easier than the 'Intro to Machine Learning' class. I have no interest in this class whatsoever."
+    },
+    {
+      "department": "ITCS",
+      "courseNumber": "4232",
+      "courseTitle": "Game Design and Development Studio",
+      "reasonForTaking": " It was the most aligned with my own personal interests and goals of all the capstone courses."
+    },
+    {
+      "department": "ITCS",
+      "courseNumber": "4123",
+      "courseTitle": "Visualization and Visual Communication",
+      "reasonForTaking": "I just needed another elective. Again, does not particularly interest me."
+    }
+  ],
+  "quote": "Broken crayons still color.",
+  "quoteAuthor": "Unknown",
+  "funnyItem": "",
+  "somethingToShare": "",
+  "footerLinks": [
+    {
+      "label": "CLT Web",
+      "url": "https://webpages.charlotte.edu/ilemmons/"
+    },
+    {
+      "label": "GitHub.io",
+      "url": "https://bellalemmons.github.io/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/bellalemmons/bellalemmons.github.io"
+    },
+    {
+      "label": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/bellalemmons"
+    },
+    {
+      "label": "Codecademy",
+      "url": "https://www.codecademy.com/profiles/BellaLemmons"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/isabelle-lemmons-a41935328"
+    }
+  ]
+}

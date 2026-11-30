@@ -1,8 +1,86 @@
-const formElement = document.getElementById("introform");
-  formElement.addEventListener("submit", (e) => e.preventDefault()); // prevents page refresh / default behavior
+const form = document.getElementById("introForm");
+
+document.addEventListener("DOMContentLoaded", () => {
+  const generateIntro = () => {
+      const firstname = document.getElementById('firstname');
+      const middlename = document.getElementById('middlename');
+      const nickname = document.getElementById('nickname');
+      const lastname = document.getElementById('lastname');
+      const statement = document.getElementById('statement');
+      const date = document.getElementById('date');
+      const mascotadj = document.getElementById('mascotadj');
+      const mascotanimal = document.getElementById('mascotanimal');
+      const divider = document.getElementById('divider');
+      const intropic = document.getElementById('intropicture').files[0];
+      const caption = document.getElementById('caption');
+      const personalstatement = document.getElementById('personalstatement');
+      const personalbg = document.getElementById('personalbg');
+      const professionalbg = document.getElementById('professionalbg');
+      const academicbg = document.getElementById('academicbg');
+      const primarypc = document.getElementById('primarypc');
+      const primarylocation = document.getElementById('primarylocation');
+      const altpclocation = document.getElementById('altpclocation');
+      const funfact = document.getElementById('funfact');
+      const extrafact = document.getElementById('extrafact');
+      const quote = document.getElementById('quote');
+      const quotesource = document.getElementById('quotesource');
+      const courses = Array.from(document.getElementBysomething());
+      const cltweb = document.getElementById('cltweb');
+      const githubio = document.getElementById('githubio');
+      const github = document.getElementById('github');
+      const freecodecamp = document.getElementById('freecodecamp');
+      const codecademy = document.getElementById('codecademy');
+      const linkedin = document.getElementById('linkedin');
+      const result = document.getElementById('results');
+
+
+        result.innerHTML = `
+        <p><em>${lastname}, ${firstname} ${middlename}</em></p><br>
+        <p>${statement}</p><br><br>
+
+        <h6>${firstname} ${middlename} "${nickname}" ${lastname} ${divider} ${mascotadj} ${mascotanimal}</h6>
+        <figure>
+          <img src="${intropic}">
+          <figcaption><em>${caption}</em></figcaption>
+        </figure>
+        
+        <div class="container">
+          <p class="left">${personalstatement}</p>
+          <ul>
+            <li><strong>Personal Background:</strong> ${personalbg}</li>
+            <li><strong>Professional Background:</strong> ${professionalbg}</li>
+            <li><strong>Academic Background:</strong> ${academicbg}</li>
+            <li><strong>Primary Work Computer:</strong> ${primarypc}</li>
+            <li><strong>Primary Work Location:</strong> ${primarylocation}</li>
+            <li><strong>Alternate Computer and Location:</strong> ${altpclocation}</li>
+            <li><strong>Courses I'm Taking, & Why:</strong>
+              <ol>
+                  <li>this is where courses go bro i gotta figure this out</li>
+              </ol>
+            </li>
+          </ul>
+          <blockquote>${quote}<br><br><em> ~ ${quotesource}</em></blockquote><br>
+        </div>
+        <footer>
+          <p>
+            <a href="${cltweb}">CLT Web</a> ${divider}
+            <a href="${githubio}">GitHub.io</a> ${divider}
+            <a href="${github}">GitHub</a> ${divider}
+            <a href="${freecodecamp}">FreeCodeCamp</a> ${divider}
+            <a href="${codecademy}">Codecademy</a> ${divider}
+            <a href="${linkedin}">LinkedIn</a> ${divider}
+          </p>
+        </footer>
+        `;
+};
+})
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  generateIntro();
+});
 
 const fieldContainer=document.getElementById("fieldContainer");
-
 const addCourseButton=document.getElementById("addCourse");
 const submitButton=document.getElementById("submit");
 const removeCourseButton=document.getElementById("removeCourse");
@@ -75,16 +153,27 @@ function loadImage(){
   document.getElementById('loadImage').innerHTML = text;
 }
 
-function generateIntro(){
-  //assign all variables to their respective getElementByID(thatElement)
-  //getElementByID(picture).files[0];
-  //result.innerHTML
-  //do courses as an array
-  //make a section for the result, then format like 
-  //add button to reset form
+function generateHTML(){
+  const container = document.getElementById();
+  container.innerHTML=`
+
+  `;
 }
 
-submitButton.addEventListener("click", generateIntro);
+function generateJSON(){
+  const container = document.getElementById();
+  container.innerHTML=`
+  <p>
+  </p> 
+  `;
+}
+
+function generateXML(){
+  const container = document.getElementById();
+  container.innerHTML=`
+    
+  `;
+}
 
 
 
