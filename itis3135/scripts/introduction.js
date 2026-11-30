@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </footer>
         `;
 };
-})
+});
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
