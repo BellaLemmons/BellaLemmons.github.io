@@ -1,179 +1,151 @@
-const form = document.getElementById("introForm");
-
 document.addEventListener("DOMContentLoaded", () => {
-  const generateIntro = () => {
-      const firstname = document.getElementById('firstname');
-      const middlename = document.getElementById('middlename');
-      const nickname = document.getElementById('nickname');
-      const lastname = document.getElementById('lastname');
-      const statement = document.getElementById('statement');
-      const date = document.getElementById('date');
-      const mascotadj = document.getElementById('mascotadj');
-      const mascotanimal = document.getElementById('mascotanimal');
-      const divider = document.getElementById('divider');
-      const intropic = document.getElementById('intropicture').files[0];
-      const caption = document.getElementById('caption');
-      const personalstatement = document.getElementById('personalstatement');
-      const personalbg = document.getElementById('personalbg');
-      const professionalbg = document.getElementById('professionalbg');
-      const academicbg = document.getElementById('academicbg');
-      const primarypc = document.getElementById('primarypc');
-      const primarylocation = document.getElementById('primarylocation');
-      const altpclocation = document.getElementById('altpclocation');
-      const funfact = document.getElementById('funfact');
-      const extrafact = document.getElementById('extrafact');
-      const quote = document.getElementById('quote');
-      const quotesource = document.getElementById('quotesource');
-      const courses = Array.from(document.getElementBysomething());
-      const cltweb = document.getElementById('cltweb');
-      const githubio = document.getElementById('githubio');
-      const github = document.getElementById('github');
-      const freecodecamp = document.getElementById('freecodecamp');
-      const codecademy = document.getElementById('codecademy');
-      const linkedin = document.getElementById('linkedin');
-      const result = document.getElementById('results');
+  const form = document.getElementById("introform");
+  const result = document.getElementById("results");
+  const addCourseBtn = document.getElementById("addCourse");
+  const clearBtn = document.getElementById("clear");
+  const courseContainer = document.getElementById("fieldContainer");
 
+  // Display result (defined before use to satisfy no-use-before-define)
+  const showResult = () => {
+    const firstName = document.getElementById("firstname").value.trim();
+    const lastName = document.getElementById("lastname").value.trim();
+    if (!firstName || !lastName) {
+      alert("Please fill out all required fields!");
+      return;
+    }
 
-        result.innerHTML = `
-        <p><em>${lastname}, ${firstname} ${middlename}</em></p><br>
-        <p>${statement}</p><br><br>
+    const middlename = document.getElementById("middlename").value;
+    const nickname = document.getElementById("nickname").value;
+    const statement = document.getElementById("statement").value;
+    const date = document.getElementById("date").value;
 
-        <h6>${firstname} ${middlename} "${nickname}" ${lastname} ${divider} ${mascotadj} ${mascotanimal}</h6>
-        <figure>
-          <img src="${intropic}">
-          <figcaption><em>${caption}</em></figcaption>
-        </figure>
-        
-        <div class="container">
-          <p class="left">${personalstatement}</p>
-          <ul>
-            <li><strong>Personal Background:</strong> ${personalbg}</li>
-            <li><strong>Professional Background:</strong> ${professionalbg}</li>
-            <li><strong>Academic Background:</strong> ${academicbg}</li>
-            <li><strong>Primary Work Computer:</strong> ${primarypc}</li>
-            <li><strong>Primary Work Location:</strong> ${primarylocation}</li>
-            <li><strong>Alternate Computer and Location:</strong> ${altpclocation}</li>
-            <li><strong>Courses I'm Taking, & Why:</strong>
-              <ol>
-                  <li>this is where courses go bro i gotta figure this out</li>
-              </ol>
-            </li>
-          </ul>
-          <blockquote>${quote}<br><br><em> ~ ${quotesource}</em></blockquote><br>
-        </div>
-        <footer>
-          <p>
-            <a href="${cltweb}">CLT Web</a> ${divider}
-            <a href="${githubio}">GitHub.io</a> ${divider}
-            <a href="${github}">GitHub</a> ${divider}
-            <a href="${freecodecamp}">FreeCodeCamp</a> ${divider}
-            <a href="${codecademy}">Codecademy</a> ${divider}
-            <a href="${linkedin}">LinkedIn</a> ${divider}
-          </p>
-        </footer>
-        `;
-};
-});
+    const pictureFile = document.getElementById("intropicture").files[0];
+    let imgSrc = document.getElementById("intropicture").value;
+    if (pictureFile) {
+      imgSrc = URL.createObjectURL(pictureFile);
+    }
 
-form.addEventListener("submit", (e) => {
-  e.preventDefault();
-  generateIntro();
-});
+    const divider = document.getElementById("divider").value;
+    const mascotAdj = document.getElementById("mascotadj").value;
+    const mascotAnimal = document.getElementById("mascotanimal").value;
+    const picCaption = document.getElementById("caption").value;
+    const personalStatement = document.getElementById("personalstatement").value;
+    const personalbg = document.getElementById("personalbg").value;
+    const professionalbg = document.getElementById("professionalbg").value;
+    const academicbg = document.getElementById("academicbg").value;
+    const primarypc = document.getElementById("primarypc").value;
+    const primarylocation = document.getElementById("primarylocation").value;
+    const altpclocation = document.getElementById("altpclocation").value;
+    const funfact = document.getElementById("funfact").value;
+    const extrafact = document.getElementById("extrafact").value;
+    const quote = document.getElementById("quote").value;
+    const quoteAuthor = document.getElementById("quotesource").value;
 
-const fieldContainer=document.getElementById("fieldContainer");
-const addCourseButton=document.getElementById("addCourse");
-const submitButton=document.getElementById("submit");
-const removeCourseButton=document.getElementById("removeCourse");
-
-const clearButton = document.getElementById("clear");
-const inputs = Array.from(document.querySelectorAll("form input"));
-const textAreas = Array.from(document.querySelectorAll("form textarea"));
-clearButton.addEventListener("click", function () {
-  inputs.forEach((input) => (input.value = ""));
-  textAreas.forEach((textarea) => (textarea.value = ""));
-});
-
-function addCourse(){
-//create wrapper div
-  const wrapper = document.createElement("div");
-  wrapper.classList.add("fieldWrapper");
-
-  //create new input
-  const newCourseLabel = document.createElement("label");
-  newCourseLabel.textContent = "Course Name: ";
-
-  const newCourseName = document.createElement("input");
-  newCourseName.type = 'text';
-  newCourseName.placeholder = "XXXX1234 - Course Name";
-
-  const newReasonLabel = document.createElement("label");
-  newReasonLabel.textContent = "Reason For Taking: ";
-
-  const newCourseReason = document.createElement("textarea");
-  newCourseReason.placeholder = "Insert reason for taking this course.";
-
-  const removeCourseButton = document.createElement("button");
-  removeCourseButton.type = "button";
-  removeCourseButton.innerText = 'Remove Course';
-  removeCourseButton.classList.add("removeCourse");
-  
-
-  wrapper.appendChild(newCourseLabel);
-  wrapper.appendChild(newCourseName);
-  wrapper.appendChild(document.createElement("br"));
-  wrapper.appendChild(newReasonLabel);
-  wrapper.appendChild(document.createElement("br"));
-  wrapper.appendChild(newCourseReason);
-  wrapper.appendChild(document.createElement("br"));
-  wrapper.appendChild(removeCourseButton);
-  wrapper.appendChild(document.createElement("br"));
-  wrapper.appendChild(document.createElement("br"));
-
-  fieldContainer.appendChild(wrapper);
-  removeCourseButton.addEventListener("click", () => {
-    fieldContainer.removeChild(wrapper);
-  });
-}
-
-addCourseButton.addEventListener("click", addCourse);
-
-document.querySelectorAll(".removeCourse").forEach((button) => {
-  button.addEventListener("click", (e) => {
-    const wrapper = e.target.parentElement;
-    fieldContainer.removeChild(wrapper);
-  });
-});
-
-function loadImage(){
-  var image = document.getElementById('intropicture').files[0];
-
-  const imageUrl = URL.createObjectURL(image);
-
-  var text="<img src=\"" + imageUrl + "\" >";
-  document.getElementById('loadImage').innerHTML = text;
-}
-
-function generateHTML(){
-  const container = document.getElementById();
-  container.innerHTML=`
-
-  `;
-}
-
-function generateJSON(){
-  const container = document.getElementById();
-  container.innerHTML=`
-  <p>
-  </p> 
-  `;
-}
-
-function generateXML(){
-  const container = document.getElementById();
-  container.innerHTML=`
+    const bullets = Array.from(document.querySelectorAll("#mainBullets input")).map((i) => i.value);
+    const courses = Array.from(courseContainer.children).map((c) => ({
+      dept: c.querySelector(".dept").value,
+      num: c.querySelector(".num").value,
+      name: c.querySelector(".courseName").value,
+      reason: c.querySelector(".reason").value
+    }));
     
-  `;
-}
+    const cltweb = document.getElementById("cltweb").value;
+    const githubio = document.getElementById("githubio").value;
+    const github = document.getElementById("github").value;
+    const freecodecamp = document.getElementById("freecodecamp").value;
+    const codecademy = document.getElementById("codecademy").value;
+    const linkedin = document.getElementById("linkedin").value;
 
+    result.innerHTML = `
+      <section class="introResult">
+      <p class="left">${statement} - ${date}</p>
+        
+        <h6>${firstName} ${middlename} "${nickname}" ${lastName} ${divider} ${mascotAdj} ${mascotAnimal}</h6>
+        
+        <figure>
+        <img src="${imgSrc}" alt="Picture of ${firstName}">
+        <figcaption><em>${picCaption}</em></figcaption>
+        </figure>
+        <div class="container">
+        <p class="left">${personalStatement}</p>
+          <ul>
+            <li><strong>Personal Background</strong>: ${personalbg} </li>
+            <li><strong>Professional Background</strong>: ${professionalbg}</li>
+            <li><strong>Academic Background</strong>: ${academicbg}</li>
+            <li><strong>Primary Work Computer</strong>: ${primarypc}</li>
+            <li><strong>Primary Work Location</strong>: ${primarylocation}</li>
+            <li><strong>Alternate Computer and Location</strong>: ${altpclocation}</li>
+            <li><strong>Fun Fact</strong>: ${funfact}</li>
+            <li><strong>Extra Fact</strong>: ${extrafact}</li>
+            ${bullets.map((b) => `<li>${b}</li>`).join("")}      <li><strong>Courses I'm Taking, & Why: </strong></li>
+          <ol>
+          ${courses.map((c) => `<li>${c.dept} ${c.num} â€“ ${c.name} (${c.reason})</li>`).join("")}
+        </ol>
+        </ul>
+        <br>
+        
+        <blockquote>"${quote}"<br><br><em> ~ ${quoteAuthor}</em></blockquote><br><br>
 
+        <p><a href="${cltweb}">CLT Web</a> ${divider} 
+        <a href="${githubio}">GitHub.io</a> ${divider} 
+        <a href="${github}">GitHub</a> ${divider} 
+        <a href="${freecodecamp}">freeCodeCamp</a> ${divider}
+        <a href="${codecademy}">Codecademy</a> ${divider}
+        <a href="${linkedin}">LinkedIn</a>
+        </p>
+          
+        </div>
+        <button id="resetForm">Start Over</button>
+      </section>
+    `;
 
+    document.getElementById("resetForm").addEventListener("click", () => {
+      result.innerHTML = "";
+      form.reset();
+      form.style.display = "block";
+    });
+
+    form.style.display = "none";
+  };
+
+  // Prevent default form refresh
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    showResult();
+  });
+
+  // Reset restores default values (browser built-in)
+  form.addEventListener("reset", () => {
+    setTimeout(() => alert("Form reset to default values."), 100);
+  });
+
+  // Clear button empties all inputs
+  clearBtn.addEventListener("click", () => {
+    form.querySelectorAll("input, textarea").forEach((el) => {
+      if (el.type !== "button" && el.type !== "submit" && el.type !== "reset")
+        el.value = "";
+    });
+  });
+
+  // Add new course section
+  addCourseBtn.addEventListener("click", () => {
+    const div = document.createElement("div");
+    div.className = "course";
+    div.innerHTML = `
+      <label>Department: <input type="text" class="dept" required></label><br>
+      <label>Number: <input type="text" class="num" required></label><br>
+      <label>Name: <input type="text" class="courseName" required></label><br>
+      <label>Reason: <input type="text" class="reason" required></label><br>
+      <button type="button" class="removeCourse">Remove Course</button><br><br>
+    `;
+    courseContainer.appendChild(div);
+  });
+
+  // Delegate delete course
+  courseContainer.addEventListener("click", (e) => {
+    if (e.target.classList.contains("removeCourse")) {
+      e.target.parentElement.remove();
+    }
+  });
+
+});

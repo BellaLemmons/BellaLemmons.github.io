@@ -34,7 +34,7 @@
                     <input type="text" id="lastname" name="lastname" placeholder="Doe" value="Lemmons" required><br><br>
 
                     <label for="statement">Acknowledgement Statement:</label><br>
-                    <textarea id="statement" name="statement" placeholder="Enter your acknowledgement statement here." required>I understand that this is a public document, and I won’t put anything here I wouldn’t want anyone to see</textarea><br><br>
+                    <textarea id="statement" name="statement" placeholder="Enter your acknowledgement statement here." required>I understand that this is a public document, and I won’t put anything here I wouldn’t want anyone to see. - IHL</textarea><br><br>
 
                     <label for="date">Acknowledgement Date:</label><br>
                     <input type="date" id="date" name="date" required><br><br>
@@ -50,7 +50,6 @@
 
                     <label for="intropicture">Picture:</label><br>
                     <div id="loadImage">
-
                     </div><br>
                     <input type="file" id="intropicture" name="picture" required><br>
                     <button type="button" onclick="loadImage()">Load Image</button><br><br>
@@ -103,13 +102,11 @@
                 <fieldset>
                     <legend>Courses</legend>
                     <div id="fieldContainer">
-                        <div class="fieldWrapper">
-                            <label for="courseName">Course Name:</label>
-                            <input type="text" placeholder="XXXX1234 - Course Name" ID="courseName" name="courseName" value="ITIS3135 - Front-End Web App Development"><br>
-                            <label for="courseReason">Reason For Taking:</label><br>
-                            <textarea placeholder="Reason For Taking" id="courseReason" name="courseReason">I've taken an HTML class before, so I'd like to both refresh my HTML knowledge and potentially expand on it, too.</textarea><br>
-                            <button type="button" class="removeCourse">Remove Course</button>
-                        </div><br>
+                            <label>Department: <input type="text" class="dept" required></label><br>
+                            <label>Number: <input type="text" class="num" required></label><br>
+                            <label>Name: <input type="text" class="courseName" required></label><br>
+                            <label>Reason: <input type="text" class="reason" required></label><br>
+                            <button type="button" class="removeCourse">Remove Course</button><br><br>
                     </div>
                     <button type="button" id="addCourse">Add Course</button>
                 </fieldset>
@@ -145,7 +142,6 @@
                 </div>
             </form>
             <div id="results">
-                
             </div>
         </main>
         <script src="scripts/introduction.js"></script>
